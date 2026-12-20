@@ -36,8 +36,8 @@ The client's host-based firewall configuration is the probable cause of the obse
 
 ### Supporting Evidence
 
-- [Kali-to-Server Connectivity](evidence/screenshots/09-kali-to-server.webp)
-- [Kali-to-Client Connectivity](evidence/screenshots/10-kali-to-client.webp)
+- [Kali-to-Server Connectivity](evidence/screenshots/09-kali-to-server.png)
+- [Kali-to-Client Connectivity](evidence/screenshots/10-kali-to-client.png)
 - [Client-to-Server Connectivity](evidence/screenshots/11-client-to-server.png)
 - [Server-to-Client Connectivity](evidence/screenshots/12-server-to-client.png)
 - [Client Firewall Profile](evidence/screenshots/15a-client-firewall-profile.png)
