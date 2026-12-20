@@ -52,8 +52,12 @@ All testing was conducted within a personally owned VirtualBox laboratory enviro
 
 ## Phase 3 — FTP Traffic Analysis
 
-Pending collection.
+### FTP Authentication and Encryption Analysis
 
+| Evidence ID | Screenshot | Description |
+|---|---|---|
+| E-018 | [18-ftp-authentication.webp](screenshots/18-ftp-authentication.webp) | TCP handshake, TLS rejection, plaintext credential transmission, and successful authentication |
+| E-018A | [18a-ftp-client-config.webp](screenshots/18a-ftp-client-config.webp) | Client configuration permitting unencrypted FTP fallback |
 ## Phase 4 — Secure Protocol Comparison
 
 Pending testing.
