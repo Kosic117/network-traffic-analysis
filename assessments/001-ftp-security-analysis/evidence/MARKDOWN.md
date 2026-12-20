@@ -7,7 +7,7 @@
 - [x] 05-server-ip.png — Server Command Prompt showing ipconfig /all.
 - [x] 06-client-ip.png — Client Command Prompt showing ipconfig /all.
 - [x] 07-kali-ip.png — Kali terminal showing ip -br addr.
-- [ ] 08-ftp-service.png — FileZilla Server interface showing the running FTP service.
+- [X] 08-ftp-service.png — FileZilla Server interface showing the running FTP service.
 
 ## Phase 2 — Connectivity investigation
 
