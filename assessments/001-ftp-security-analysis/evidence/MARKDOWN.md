@@ -11,8 +11,8 @@
 
 ## Phase 2 — Connectivity investigation
 
-- [ ] 09-kali-to-server.png — Successful ping from Kali to the FTP server.
-- [ ] 10-kali-to-client.png — Failed ping from Kali to the FTP client.
+- [x] 09-kali-to-server.png — Successful ping from Kali to the FTP server.
+- [x] 10-kali-to-client.png — Failed ping from Kali to the FTP client.
 - [ ] 11-client-to-server.png — Successful ping from the FTP client to the server.
 - [ ] 12-server-to-client.png — Failed ping from the FTP server to the client.
 - [ ] 13-icmp-success-capture.png — Wireshark showing ICMP echo requests and replies between the Windows VMs.
