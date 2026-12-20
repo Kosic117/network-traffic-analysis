@@ -60,11 +60,13 @@ Pending testing.
 
 ## Packet Capture Register
 
-Original packet captures are retained privately and are not included in the public repository by default.
+Reviewed laboratory packet captures are provided to support independent verification and reproducibility of the assessment.
 
-| Capture ID | Suggested Filename | Description |
+| Capture ID | Filename | Description |
 |---|---|---|
-| PCAP-001 | 001-icmp-baseline.pcapng | Baseline ICMP connectivity investigation |
+| PCAP-001 | [001-icmp-baseline.pcapng](captures/001-icmp-baseline.pcapng) | Baseline ICMP connectivity investigation |
+
+Original, unfiltered packet captures are retained privately. Public captures are reviewed for sensitive information before publication.
 
 ## Evidence Handling Standards
 
