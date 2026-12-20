@@ -15,9 +15,9 @@
 - [x] 10-kali-to-client.png — Failed ping from Kali to the FTP client.
 - [x] 11-client-to-server.png — Successful ping from the FTP client to the server.
 - [x] 12-server-to-client.png — Failed ping from the FTP server to the client.
-- [ ] 13-icmp-success-capture.png — Wireshark showing ICMP echo requests and replies between the Windows VMs.
-- [ ] 14-icmp-failure-capture.png — Wireshark showing unanswered ICMP echo requests, if observed.
-- [ ] 15-client-firewall.png — Relevant client firewall rules, if investigated.
+- [x] 13-icmp-success-capture.png — Wireshark showing ICMP echo requests and replies between the Windows VMs.
+- [x] 14-icmp-failure-capture.png — Wireshark showing unanswered ICMP echo requests, if observed.
+- [x] 15-client-firewall.png — Relevant client firewall rules, if investigated.
 
 ## Phase 3 — FTP traffic analysis
 
