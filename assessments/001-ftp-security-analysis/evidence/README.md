@@ -68,6 +68,9 @@ All testing was conducted within a personally owned VirtualBox laboratory enviro
 | E-021 | [Data Connection](screenshots/21-ftp-data-connection.webp) | Passive FTP data connection analysis |
 | E-023 | [File Download](screenshots/23-ftp-file-download.webp) | FTP file download traffic |
 | E-024 | [Stream Analysis](screenshots/24-ftp-stream-analysis.webp) | TCP stream analysis of file transfer |
+| E-025 | [TCP Termination](screenshots/25-tcp-termination.webp) | Graceful TCP connection closure |
+| E-026 | [Protocol Statistics](screenshots/26-protocol-statistics.webp) | Protocol hierarchy analysis |
+| E-026A | [TCP Conversations](screenshots/26a-tcp-conversations.webp) | TCP session statistics |
 
 ## Phase 4 — Secure Protocol Comparison
 
@@ -107,3 +110,6 @@ Original, unfiltered packet captures are retained privately. Public captures are
 - [Laboratory Setup](../LAB_SETUP.md)
 - [Investigation Log](../INVESTIGATION_LOG.md)
 - [Technical Report](../TECHNICAL_REPORT.md)
+
+- File upload — not tested.
+- Encrypted protocol comparison — deferred.
