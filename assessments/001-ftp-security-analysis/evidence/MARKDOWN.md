@@ -24,8 +24,8 @@
 - [x] 16-ftp-connection.png — FTP client successfully connected to the server.
 - [x] 17-tcp-handshake.png — TCP SYN, SYN-ACK and ACK packets.
 - [x] 18-ftp-authentication.png — FTP authentication traffic using disposable credentials.
-- [ ] 19-ftp-commands.png — FTP commands and server response codes.
-- [ ] 20-ftp-directory-listing.png — Directory listing request and response.
+- [x] 19-ftp-commands.png — FTP commands and server response codes.
+- [x] 20-ftp-directory-listing.png — Directory listing request and response.
 - [ ] 21-ftp-data-connection.png — Separate FTP control and data connections.
 - [ ] 22-ftp-file-upload.png — Upload of a dummy test file.
 - [ ] 23-ftp-file-download.png — Download of a dummy test file.
