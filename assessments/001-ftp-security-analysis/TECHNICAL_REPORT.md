@@ -346,6 +346,37 @@ Require encryption for both FTP control and data connections or migrate to an en
 
 These observations provide supporting context and are not presented as independently validated vulnerabilities.
 
+### NTA-001-F003 — Cleartext FTP File Content Transmission
+
+| Attribute | Details |
+|---|---|
+| Severity | High — Context Dependent |
+| Status | Confirmed |
+| Classification | CWE-319 |
+| Security Impact | Confidentiality |
+| Affected Service | FTP Data Channel |
+| Evidence | E-023, E-024, PCAP-004 |
+
+**Description**
+
+File contents were transmitted over an unencrypted FTP data connection and were directly observable through passive packet analysis.
+
+The captured file payload contained 173 bytes, matching the advertised size of the requested document.
+
+**Impact**
+
+An observer with access to the relevant network traffic could recover transferred file contents without authenticating to the FTP server.
+
+In a production environment, this could expose confidential documents, financial information, employee records or other sensitive data.
+
+**Recommendation**
+
+- Replace traditional FTP with an encrypted file transfer protocol.
+- Require encryption for both authentication and file transfers.
+- If using FTPS, enforce private data channel protection.
+- Prevent fallback to unencrypted communication.
+- Restrict access to legacy file transfer services until migration is complete.
+
 ## 13. Assessment Limitations
 
 - Testing was limited to an authorized virtualized laboratory.
