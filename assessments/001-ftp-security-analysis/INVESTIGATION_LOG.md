@@ -149,3 +149,33 @@ Consolidated observations, evidence references, security findings and remediatio
 - Security policy evaluation
 - Confidentiality risk identification
 - Evidence collection and technical reporting
+
+## Entry 010 — TCP Connection Termination
+
+### Observation
+
+Captured the termination of an FTP control connection.
+
+### Analysis
+
+The client initiated closure using FIN and ACK flags. The server acknowledged the request and subsequently transmitted its own FIN.
+
+The client acknowledged the server's termination request.
+
+### Conclusion
+
+The TCP connection terminated gracefully without an observed reset.
+
+## Entry 011 — Protocol and Conversation Statistics
+
+Examined Wireshark protocol hierarchy and TCP conversation statistics.
+
+Identified 41 captured frames, 39 TCP packets, 19 FTP control packets and one FTP data packet containing 173 bytes of file contents.
+
+Three TCP conversations were identified, including separate FTP control and passive data connections.
+
+### Learning Outcome
+
+Protocol hierarchy statistics provide a high-level overview of captured traffic, while conversation statistics help distinguish individual network sessions and their associated ports.
+
+Packet-level analysis remains necessary to establish the security significance of those conversations.
