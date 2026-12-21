@@ -24,4 +24,7 @@ Thumbs.db
 
 # Allow individually reviewed laboratory captures
 !assessments/001-ftp-security-analysis/evidence/captures/001-icmp-baseline.pcapng
-
+!assessments/001-ftp-security-analysis/evidence/captures/002-ftp-plaintext-authentication.pcapng
+!assessments/001-ftp-security-analysis/evidence/captures/003-ftp-tls-enforcement.pcapng
+!assessments/001-ftp-security-analysis/evidence/captures/004-ftp-directory-listing.pcapng
+!assessments/001-ftp-security-analysis/evidence/captures/005-ftp-file-download.pcapng
