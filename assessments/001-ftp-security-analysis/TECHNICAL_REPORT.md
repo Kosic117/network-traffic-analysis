@@ -201,15 +201,90 @@ Evidence: E-020 and PCAP-004.
 
 ## 11. File Transfer Analysis
 
-A file download was performed to investigate the confidentiality of FTP data transfers.
+## 11. File Transfer Analysis
 
-The resulting traffic was captured separately for application-layer and TCP stream analysis.
+An authorized FTP file download was performed to evaluate the confidentiality of transferred file contents.
 
-The assessment examined whether file contents could be observed or reconstructed from unencrypted network traffic.
+The client requested `Employee PII.txt` using the RETR command.
 
-File upload testing was excluded because write permissions were not established.
+The server negotiated a passive data connection using the following response:
 
-Evidence: E-023, E-024 and PCAP-005.
+`227 Entering Passive Mode (192,168,50,20,205,224)`
+
+The negotiated server port was calculated as:
+
+`(205 × 256) + 224 = 52704`
+
+| Attribute | Value |
+|---|---|
+| Client IP | 192.168.50.30 |
+| Client Data Port | 49164 |
+| Server IP | 192.168.50.20 |
+| Server Data Port | 52704 |
+| Transport Protocol | TCP |
+| Captured File Payload | 173 bytes |
+
+Packet 24 contained 173 bytes of unencrypted file contents, matching the file size observed during the earlier directory enumeration.
+
+The server subsequently returned response code 226, confirming successful transfer completion.
+
+This demonstrated that an observer with access to the relevant network traffic could recover file contents without independently authenticating to the FTP server.
+
+File upload testing was excluded because server write permissions were not established.
+
+Evidence: E-023, E-024 and PCAP-004.
+
+### 11.1 TCP Session Termination
+
+A separate capture was collected to examine FTP control connection termination.
+
+The client initiated graceful TCP closure using the following sequence:
+
+| Packet | Direction | Flags |
+|---|---|---|
+| 1 | Client to Server | FIN, ACK |
+| 2 | Server to Client | ACK |
+| 3 | Server to Client | FIN, ACK |
+| 4 | Client to Server | ACK |
+
+The termination sequence completed in approximately 0.953 milliseconds.
+
+No TCP reset was observed. FTP application-layer logout commands were not present in the termination capture.
+
+Evidence: E-025 and PCAP-005.
+
+### 11.2 Protocol Hierarchy Analysis
+
+Wireshark protocol hierarchy statistics were examined for the file download capture.
+
+| Metric | Observed Value |
+|---|---|
+| Total Frames | 41 |
+| Total Captured Bytes | 3,180 |
+| TCP Packets | 39 |
+| FTP Control Packets | 19 |
+| FTP Data Packets | 1 |
+| ARP Packets | 2 |
+| FTP Data Payload | 173 bytes |
+| TCP Conversations | 3 |
+
+Protocol hierarchy categories overlap because application-layer protocols are encapsulated within transport and network-layer protocols.
+
+Evidence: E-026.
+
+### 11.3 TCP Conversation Analysis
+
+Three TCP conversations were identified within the file download capture.
+
+| Client Port | Server Port | Packets | Classification |
+|---|---|---|---|
+| 49162 | 21 | 5 | FTP control session timeout |
+| 49163 | 21 | 26 | FTP control session |
+| 49164 | 52704 | 8 | Passive FTP data connection |
+
+The conversation statistics confirmed that FTP commands and file contents were transported using separate TCP connections.
+
+Evidence: E-026A.
 
 ## 12. Security Findings
 
