@@ -56,8 +56,14 @@ All testing was conducted within a personally owned VirtualBox laboratory enviro
 
 | Evidence ID | Screenshot | Description |
 |---|---|---|
-| E-018 | [18-ftp-authentication.webp](screenshots/18-ftp-authentication.webp) | TCP handshake, TLS rejection, plaintext credential transmission, and successful authentication |
-| E-018A | [18a-ftp-client-config.webp](screenshots/18a-ftp-client-config.webp) | Client configuration permitting unencrypted FTP fallback |
+| E-016 | [FTP Connection](screenshots/16-ftp-connection.png) | Successful FTP client connection |
+| E-017 | [TCP Handshake](screenshots/17-tcp-handshake.png) | TCP three-way handshake and connection establishment |
+| E-018 | [FTP Authentication](screenshots/18-ftp-authentication.webp) | Plaintext authentication following TLS rejection |
+| E-018A | [Optional TLS](screenshots/18a-ftp-client-config.webp) | Client configuration permitting unencrypted fallback |
+| E-018B | [Mandatory TLS](screenshots/18c-ftp-tls-required.png) | Client configuration requiring explicit TLS |
+| E-018C | [TLS Enforcement](screenshots/18d-ftp-tls-enforcement.png) | Packet capture of mandatory TLS connection attempt |
+| E-018D | [Connection Rejection](screenshots/18e-ftp-connection-rejected.png) | Client-side connection failure evidence |
+
 ## Phase 4 — Secure Protocol Comparison
 
 Pending testing.
@@ -69,6 +75,8 @@ Reviewed laboratory packet captures are provided to support independent verifica
 | Capture ID | Filename | Description |
 |---|---|---|
 | PCAP-001 | [001-icmp-baseline.pcapng](captures/001-icmp-baseline.pcapng) | Baseline ICMP connectivity investigation |
+| PCAP-002 | [FTP Authentication](captures/002-ftp-plaintext-authentication.pcapng) | TCP connection, TLS negotiation failure and plaintext authentication |
+| PCAP-003 | [TLS Enforcement](captures/003-ftp-tls-enforcement.pcapng) | Controlled test of mandatory client-side encryption |
 
 Original, unfiltered packet captures are retained privately. Public captures are reviewed for sensitive information before publication.
 
