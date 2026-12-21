@@ -1,70 +1,85 @@
-# Network Traffic Analysis Portfolio
+# NTA-001 — FTP Protocol Security Analysis
+
+![Status](https://img.shields.io/badge/Status-Complete-green)
+![Category](https://img.shields.io/badge/Category-Network%20Security-blue)
+![Tool](https://img.shields.io/badge/Tool-Wireshark-blue)
 
 ## Overview
 
-This repository documents my hands-on network traffic analysis and protocol security assessments conducted within controlled virtual laboratory environments.
+A practical network traffic analysis assessment investigating the security limitations of traditional FTP within an isolated virtualized laboratory.
 
-The objective is to develop practical cybersecurity skills through packet inspection, protocol analysis, security assessments, and evidence-based technical reporting.
+The project examines network connectivity, TCP connection establishment, plaintext authentication, encryption negotiation, passive-mode data connections and information disclosure.
 
-## Objectives
+## Key Findings
 
-- Develop practical proficiency with Wireshark.
-- Analyze network communications across the TCP/IP model.
-- Identify insecure protocol implementations and configurations.
-- Evaluate authentication and data confidentiality.
-- Investigate network behavior through packet-level evidence.
-- Develop technical reporting and remediation skills.
+| Finding | Severity | Status |
+|---|---|---|
+| Cleartext FTP credential transmission | High | Confirmed |
+| Unencrypted directory metadata | Medium | Confirmed |
 
-## Tools and Technologies
+Severity ratings are qualitative and dependent on deployment conditions.
+
+## Technical Skills Demonstrated
+
+- Network traffic analysis
+- Packet capture and TCP stream reconstruction
+- Network and host firewall troubleshooting
+- TCP connection lifecycle analysis
+- Application-layer protocol analysis
+- Passive FTP port negotiation
+- Security control evaluation
+- Vulnerability documentation
+- Evidence-based investigation
+
+## Tools
 
 - Wireshark
-- Oracle VirtualBox
 - Kali Linux
-- TCP/IP
-- Virtual networking
-- FTP
+- Oracle VirtualBox
+- FileZilla
+- Windows Firewall
+- Netstat
+- Netsh
 
-Additional tools and protocols will be incorporated as the portfolio expands.
+## Selected Evidence
 
-## Assessments
+### FTP Authentication
 
-| ID | Assessment | Status |
-|---|---|---|
-| NTA-001 | [FTP Protocol Security Analysis](assessments/001-ftp-security-analysis/) | In Progress |
+![FTP Authentication](evidence/screenshots/18-ftp-authentication.webp)
 
-## Methodology
+Plaintext authentication following unsuccessful TLS negotiation.
 
-Each assessment follows a structured investigation process:
+### Directory Metadata Exposure
 
-1. Define the scope and objectives.
-2. Establish a controlled laboratory environment.
-3. Generate and capture network traffic.
-4. Analyze protocol behavior.
-5. Identify security implications.
-6. Evaluate potential remediation measures.
-7. Document findings and supporting evidence.
+![Directory Listing](evidence/screenshots/20-ftp-directory-listing.webp)
 
-## Documentation Standards
+Readable directory metadata reconstructed from an FTP data stream.
 
-Assessments include laboratory configurations, investigation logs, technical analysis, supporting evidence, and security recommendations.
+### Passive Data Connection
 
-Observed results are distinguished from assumptions and theoretical security risks.
+![FTP Data Connection](evidence/screenshots/21-ftp-data-connection.webp)
 
-## Ethics and Authorization
+Analysis of separate FTP control and data connections.
 
-All assessments are conducted against personally owned or explicitly authorized systems within controlled laboratory environments.
+## Documentation
 
-Sensitive information is excluded from publicly available evidence.
+- [Laboratory Setup](LAB_SETUP.md)
+- [Investigation Log](INVESTIGATION_LOG.md)
+- [Technical Assessment Report](TECHNICAL_REPORT.md)
+- [Evidence Register](evidence/README.md)
 
-## Learning Resources
+## Future Work
 
-- [Kali Linux Hacking Lab for Beginners — Udemy](https://www.udemy.com/course/kali-linux-hacking/)
-- Wireshark documentation
-- Relevant protocol specifications and security documentation
+- Compare plaintext FTP against encrypted FTPS or SFTP.
+- Evaluate encrypted file transfer configurations.
+- Investigate additional application-layer protocols.
+- Explore detection opportunities using IDS and SIEM platforms.
 
-Course material and AI-assisted guidance may be used to support learning, technical understanding, and documentation. Practical testing, observations, and analysis are performed within my own laboratory environment.
+## Authorization
+
+All testing was performed within an authorized personal laboratory for educational and professional development purposes.
 
 ## Author
 
-M. Schoenbeck  
+**M. Schoenbeck**  
 CompTIA Security+ Certified
