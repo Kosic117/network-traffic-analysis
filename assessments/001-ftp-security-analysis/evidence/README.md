@@ -63,6 +63,11 @@ All testing was conducted within a personally owned VirtualBox laboratory enviro
 | E-018B | [Mandatory TLS](screenshots/18c-ftp-tls-required.png) | Client configuration requiring explicit TLS |
 | E-018C | [TLS Enforcement](screenshots/18d-ftp-tls-enforcement.png) | Packet capture of mandatory TLS connection attempt |
 | E-018D | [Connection Rejection](screenshots/18e-ftp-connection-rejected.png) | Client-side connection failure evidence |
+| E-019 | [FTP Commands](screenshots/19-ftp-commands.webp) | FTP commands and server responses |
+| E-020 | [Directory Listing](screenshots/20-ftp-directory-listing.webp) | Plaintext directory metadata |
+| E-021 | [Data Connection](screenshots/21-ftp-data-connection.webp) | Passive FTP data connection analysis |
+| E-023 | [File Download](screenshots/23-ftp-file-download.webp) | FTP file download traffic |
+| E-024 | [Stream Analysis](screenshots/24-ftp-stream-analysis.webp) | TCP stream analysis of file transfer |
 
 ## Phase 4 — Secure Protocol Comparison
 
@@ -77,6 +82,13 @@ Reviewed laboratory packet captures are provided to support independent verifica
 | PCAP-001 | [001-icmp-baseline.pcapng](captures/001-icmp-baseline.pcapng) | Baseline ICMP connectivity investigation |
 | PCAP-002 | [FTP Authentication](captures/002-ftp-plaintext-authentication.pcapng) | TCP connection, TLS negotiation failure and plaintext authentication |
 | PCAP-003 | [TLS Enforcement](captures/003-ftp-tls-enforcement.pcapng) | Controlled test of mandatory client-side encryption |
+| PCAP-004 | [Directory Listing](captures/004-ftp-directory-listing.pcapng) | FTP commands and passive data connection |
+| PCAP-005 | [File Download](captures/005-ftp-file-download.pcapng) | FTP file download and data stream analysis |
+
+### Assessment Exclusions
+
+- E-022: File upload — not tested.
+- Encrypted protocol comparison — deferred to future assessment.
 
 Original, unfiltered packet captures are retained privately. Public captures are reviewed for sensitive information before publication.
 
