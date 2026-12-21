@@ -21,9 +21,9 @@
 
 ## Phase 3 — FTP traffic analysis
 
-- [ ] 16-ftp-connection.png — FTP client successfully connected to the server.
-- [ ] 17-tcp-handshake.png — TCP SYN, SYN-ACK and ACK packets.
-- [ ] 18-ftp-authentication.png — FTP authentication traffic using disposable credentials.
+- [x] 16-ftp-connection.png — FTP client successfully connected to the server.
+- [x] 17-tcp-handshake.png — TCP SYN, SYN-ACK and ACK packets.
+- [x] 18-ftp-authentication.png — FTP authentication traffic using disposable credentials.
 - [ ] 19-ftp-commands.png — FTP commands and server response codes.
 - [ ] 20-ftp-directory-listing.png — Directory listing request and response.
 - [ ] 21-ftp-data-connection.png — Separate FTP control and data connections.
