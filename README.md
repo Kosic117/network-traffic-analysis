@@ -45,28 +45,28 @@ Severity ratings are qualitative and dependent on deployment conditions.
 
 ### FTP Authentication
 
-![FTP Authentication](evidence/screenshots/18-ftp-authentication.png)
+![FTP Authentication](assessments/001-ftp-security-analysis/evidence/screenshots/18-ftp-authentication.png)
 
 Plaintext authentication following unsuccessful TLS negotiation.
 
 ### Directory Metadata Exposure
 
-![Directory Listing](evidence/screenshots/20-ftp-directory-listing.png)
+![Directory Listing](assessments/001-ftp-security-analysis/evidence/screenshots/20-ftp-directory-listing.png)
 
 Readable directory metadata reconstructed from an FTP data stream.
 
 ### Passive Data Connection
 
-![FTP Data Connection](evidence/screenshots/21-ftp-data-connection.png)
+![FTP Data Connection](assessments/001-ftp-security-analysis/evidence/screenshots/21-ftp-data-connection.png)
 
 Analysis of separate FTP control and data connections.
 
 ## Documentation
 
-- [Laboratory Setup](LAB_SETUP.md)
-- [Investigation Log](INVESTIGATION_LOG.md)
-- [Technical Assessment Report](TECHNICAL_REPORT.md)
-- [Evidence Register](evidence/README.md)
+- [Laboratory Setup](assessments/001-ftp-security-analysis/LAB_SETUP.md)
+- [Investigation Log](assessments/001-ftp-security-analysis/INVESTIGATION_LOG.md)
+- [Technical Assessment Report](assessments/001-ftp-security-analysis/TECHNICAL_REPORT.md)
+- [Evidence Register](assessments/001-ftp-security-analysis/evidence/README.md)
 
 ## Future Work
 
