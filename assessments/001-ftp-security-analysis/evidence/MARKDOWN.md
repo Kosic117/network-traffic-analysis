@@ -26,12 +26,12 @@
 - [x] 18-ftp-authentication.png — FTP authentication traffic using disposable credentials.
 - [x] 19-ftp-commands.png — FTP commands and server response codes.
 - [x] 20-ftp-directory-listing.png — Directory listing request and response.
-- [ ] 21-ftp-data-connection.png — Separate FTP control and data connections.
-- [ ] 22-ftp-file-upload.png — Upload of a dummy test file.
-- [ ] 23-ftp-file-download.png — Download of a dummy test file.
-- [ ] 24-ftp-stream-analysis.png — Reconstructed FTP conversation using Follow TCP Stream.
-- [ ] 25-tcp-termination.png — TCP session termination.
-- [ ] 26-protocol-statistics.png — Wireshark protocol hierarchy or conversation statistics.
+- [x] 21-ftp-data-connection.png — Separate FTP control and data connections.
+- [x] 22-ftp-file-upload.png — Upload of a dummy test file.
+- [x] 23-ftp-file-download.png — Download of a dummy test file.
+- [x] 24-ftp-stream-analysis.png — Reconstructed FTP conversation using Follow TCP Stream.
+- [x] 25-tcp-termination.png — TCP session termination.
+- [x] 26-protocol-statistics.png — Wireshark protocol hierarchy or conversation statistics.
 
 ## Phase 4 — Optional security comparison
 
